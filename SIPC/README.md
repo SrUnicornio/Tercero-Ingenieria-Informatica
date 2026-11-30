@@ -37,25 +37,26 @@ pip install pygame opencv-python mediapipe numpy pymunk
 
 ## Ejecución
 
-El modelo `hand_landmarker.task` se carga con una ruta relativa, así que hay que lanzarlo **desde esta carpeta**:
+El modelo `hand_landmarker.task` se carga con una ruta relativa al directorio de trabajo, así que todos los scripts (también los de los tutoriales y las pruebas) se lanzan **desde esta carpeta**:
 
 ```bash
 cd SIPC
 python SIPC_P03_reconocimiento_gestos.py
+python Tuto_2/draw_hand_landmarks.py     # por ejemplo
 ```
 
 ## Estructura
 
 ```
 SIPC_P03_reconocimiento_gestos.py   Versión final entregada (P03)
-hand_landmarker.task                Modelo de MediaPipe para detectar la mano
+hand_landmarker.task                Modelo de MediaPipe para detectar la mano (único para todo el repo)
 Tuto_1/, Tuto_2/                    Tutoriales de clase: Pymunk, colisiones y landmarks
 Pruebas_Alvaro/                     Prototipos intermedios:
+  hand.py, handb.py, ball.py, prueba.py  primeras pruebas de MediaPipe y Pymunk
   Gen_Laberinto.py                    generador de laberintos
   Mov_lab_man*.py                     laberinto controlado con teclado
   Mov_lab_Cam*.py                     laberinto controlado con la cámara (Cam6 ≈ versión final)
   Juan/                               prototipos de Juan Esteban Tamayo Marmolejo
-hand.py, handb.py, ball.py, prueba.py  Pruebas iniciales de MediaPipe y Pymunk
 ```
 
 ## Tecnologías

@@ -1,0 +1,23 @@
+# Binarios y objetos compilados
+bin/
+obj/
+build/
+*.o
+*.out
+*.exe
+
+# Entregas comprimidas
+*.zip
+*.tar.gz
+*.rar
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
