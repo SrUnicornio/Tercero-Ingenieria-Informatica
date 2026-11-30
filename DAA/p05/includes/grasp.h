@@ -1,5 +1,5 @@
 /**
- * Universiddad de La Laguna
+ * Universidad de La Laguna
  * Escuela Superior de Ingeniería y Tecnología
  * Grado en Ingeniería Informática
  * Curso: 3º

@@ -36,7 +36,7 @@ class NoTwoInstructionsStrategy : public ValidationStrategy {
 };
 
 /**
- * @brief Estrategia para verificar que no hay una instruccion seguida de una
+ * @brief Estrategia para verificar que no hay una instrucción seguida de una
  * etiqueta
  */
 class NoInstructiosLabelStrategy : public ValidationStrategy {
@@ -189,13 +189,13 @@ void FileProcessor::processFile(const std::string& input_file,
 #include <string>
 
 /**
- * @brief Regural expression to check if an instruction is valid
+ * @brief Regular expression to check if an instruction is valid
  */
 const std::regex kInstructionRegex(
     R"(^\s*(\w+:)?\s*(LOAD|STORE|ADD|SUB|MUL|DIV|READ|WRITE|JUMP|JGTZ|JZERO|HALT)(\s.*|$))");
 
 /**
- * @brief Valida si la instruccion esta bien o mal escrita
+ * @brief Valida si la instrucción esta bien o mal escrita
  */
 class InstructionChecker {
  public:
@@ -221,7 +221,7 @@ bool InstructionChecker::isValidInstruction(const std::string& instruction) {
 #include <vector>
 
 /**
- * @brief Regural expression to check if an instruction is a jump instruction
+ * @brief Regular expression to check if an instruction is a jump instruction
  * having a label
  */
 // const std::regex kJumpRegex(R"(^\s*(JUMP|JGTZ|JZERO)\s+(\w+)\s*$)");
@@ -298,7 +298,7 @@ class ProgramLoader {
 #endif  // PROGRAM_LOADER_H
 
 /**
- * @brief Regural expression to check if a line have a label
+ * @brief Regular expression to check if a line have a label
  */
 const std::regex kLabelRegex(R"(^\s*([A-Z_]\w*):)");
 

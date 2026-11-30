@@ -49,7 +49,7 @@ void MultistartSearch::local_search(std::vector<Route>& solution,
         // std::cout << "Exchange move\n";
         exchange_move(new_solution, instance);
         break;
-      // reiseriotn entre rutas
+      // reinserción entre rutas
       case 4:
         // std::cout << "Reinsertion between routes move\n";
         reinsertion_between_routes(new_solution, instance);

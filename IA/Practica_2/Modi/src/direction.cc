@@ -4,18 +4,18 @@
  * Grado en Ingeniería Informática
  * Asignatura: Inteligencia Artifical
  * Curso: 3º
- * Práctica 2: Busqueda A*
+ * Práctica 2: Búsqueda A*
  * Autor: Álvaro Pérez Ramos
  * Correo: alu0101574042@ull.edu.es
  * Fecha: 18/09/2024
- * Archivo direction.cc: Implementacion de direction
+ * Archivo direction.cc: Implementación de direction
  */
 #include "direction.h"
 
 /**
  * @brief Convierte en cadena de tacto las coordenadas
- * @param dir direcion actual
- * @return la cadena asociadda a ña direccion
+ * @param dir dirección actual
+ * @return la cadena asociada a ña dirección
  */
 std::string directionToString(Direction dir) {
   switch (dir) {

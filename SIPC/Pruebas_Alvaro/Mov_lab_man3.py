@@ -212,14 +212,14 @@ while running:
     if keys[pygame.K_a]:
         laberinto.rotation_angle -= 0.01
         laberinto.rotate()
-        # La palota sigue la rotación del laberinto
+        # La pelota sigue la rotación del laberinto
         ball.rotate_with_maze(offset_x + maze_width * cell_size / 2, offset_y + maze_height * cell_size / 2, math.cos(laberinto.rotation_angle), math.sin(laberinto.rotation_angle))
     else :
         laberinto.rotation_angle = 0
     if keys[pygame.K_d]:
         laberinto.rotation_angle += 0.01
         laberinto.rotate()
-        # La palota sigue la rotación del laberinto
+        # La pelota sigue la rotación del laberinto
         ball.rotate_with_maze(offset_x + maze_width * cell_size / 2, offset_y + maze_height * cell_size / 2, math.cos(laberinto.rotation_angle), math.sin(laberinto.rotation_angle))
     else :
         laberinto.rotation_angle = 0

@@ -23,7 +23,7 @@ void Usage(int argc, char *argv[])
               << "\n\nArgumentos:"
               << "\n  <nombre_fichero_entrada>  Nombre del archivo de entrada que contiene el grafo."
               << "\n  <nombre_fichero_salida>   Nombre del archivo de salida donde se escribirá la información del grafo."
-              << "El preograma generará más archivos de salida con los resultados de las búsquedas."
+              << "El programa generará más archivos de salida con los resultados de las búsquedas."
               << "\n\nEjemplo de uso:"
               << "\n  " << argv[0] << " grafo.txt salida.txt\n" << std::endl;
     exit(0);

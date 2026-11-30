@@ -54,7 +54,7 @@ void BruteForceTSP::Permute(const Graph &graph, std::vector<int> &current_route,
     return;
   }
   // Se fija la ciudad inicial (índice 0) y se permutan las restantes.
-  // int n = current_route.size();  // Tamañano de la ruta
+  // int n = current_route.size();  // Tamaño de la ruta
   double current_distance = CalculateRouteDistance(graph, current_route);
   if (current_distance < best_distance) {
     best_distance = current_distance;

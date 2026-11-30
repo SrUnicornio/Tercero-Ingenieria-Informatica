@@ -20,7 +20,7 @@
 #include "collectionZone.h"
 #include "position.h"
 #include "vehicle.h"
-#include "soloidWasteTransferesStation.h"
+#include "solidWasteTransferStation.h"
 
 /**
  * @brief Problem parameters and locations

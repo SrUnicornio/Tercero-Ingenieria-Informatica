@@ -4,18 +4,18 @@
  * Grado en Ingeniería Informática
  * Asignatura: Inteligencia Artifical
  * Curso: 3º
- * Práctica 2: Busqueda A*
+ * Práctica 2: Búsqueda A*
  * Autor: Álvaro Pérez Ramos
  * Correo: alu0101574042@ull.edu.es
  * Fecha: 18/09/2024
- * Archivo heurintic.h: Implementacion de las heurísticas
+ * Archivo heurintic.h: Implementación de las heurísticas
  */
 #include "heuristic.h"
 
 /**
- * @brief Heuristica del camino de Manhatan
- * @param current posicion actual
- * @param end posicion de destino
+ * @brief Heurística del camino de Manhattan
+ * @param current posición actual
+ * @param end posición de destino
  * @param W factor de camino
  * @return el valor de la heurística
  */
@@ -25,9 +25,9 @@ int heuristicManhattan(const Position &current, const Position &end, int W)
 }
 
 /**
- * @brief Heuristica del camino de Euclidiana
- * @param current posicion actual
- * @param end posicion de destino
+ * @brief Heurística del camino de Euclidiana
+ * @param current posición actual
+ * @param end posición de destino
  * @param W factor de camino
  * @return el valor de la heurística
  */

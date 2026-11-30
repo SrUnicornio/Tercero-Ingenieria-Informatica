@@ -285,7 +285,7 @@ void PrintTraza(std::ofstream &output_file, Node *current_node, std::vector<Node
 }
 
 /**
- * Busqueda en anchura multiarranque
+ * Búsqueda en anchura multiarranque
  * genera nodo inicial, si no es final genera hijos
  * de los hijos se genera uno al azar, preguntamos si final
  * si no es final se generan hijos

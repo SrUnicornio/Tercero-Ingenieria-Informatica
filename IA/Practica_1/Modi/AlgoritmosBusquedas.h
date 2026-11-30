@@ -19,7 +19,7 @@ void DFS_Iterativo(std::ofstream &output_file, Node *currentNode, std::vector<No
 
 void PrintTraza(std::ofstream &output_file, Node *current_node, std::vector<Node *> &visited_nodes, std::vector<Node *> &path, int iteracion);
 
-// Modi calse
+// Modi clase
 void BFS_MultiArranque(Node *origin_node, Node *destination_node, std::ofstream &output_file);
 
 #endif // __ALGORITMOSBUSQUEDA_H__

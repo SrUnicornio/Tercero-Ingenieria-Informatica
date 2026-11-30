@@ -1,4 +1,4 @@
-# Páctica 2. Simulador de la máquina RAM
+# Práctica 2. Simulador de la máquina RAM
 
 ## Introducción
 

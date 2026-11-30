@@ -17,7 +17,7 @@
 #include <string>
 
 /**
- * @brief Abstrac class to represent vehicles
+ * @brief Abstract class to represent vehicles
  */
 class Vehicle {
  public:

@@ -4,11 +4,11 @@
  * Grado en Ingeniería Informática
  * Asignatura: Inteligencia Artifical
  * Curso: 3º
- * Práctica 2: Busqueda A*
+ * Práctica 2: Búsqueda A*
  * Autor: Álvaro Pérez Ramos
  * Correo: alu0101574042@ull.edu.es
  * Fecha: 18/09/2024
- * Archivo position.h: Declaracion de la tipo de dato Position y comparacionposition
+ * Archivo position.h: Declaración de la tipo de dato Position y comparacionposition
  */
 #ifndef __POSITION_H__
 #define __POSITION_H__

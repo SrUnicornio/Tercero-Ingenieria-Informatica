@@ -237,7 +237,7 @@ void print_best_grasp_report(const GraspResult& best_grasp, std::ostream& os) {
     os << "\n";
   }
 
-  // toatal time transport
+  // total time transport
   int total_demand = 0;
   double total_distance = 0;
   for (const auto& route : best_grasp.transport_routes) {
@@ -253,7 +253,7 @@ void print_best_grasp_report(const GraspResult& best_grasp, std::ostream& os) {
   os << "Total demand: " << total_demand << " kg\n";
   os << "Total vehicles: " << best_grasp.transport_routes.size() << "\n";
   os << "Total routes: " << best_grasp.transport_routes.size() << "\n";
-  os << "Trasnport routes: \n";
+  os << "Transport routes: \n";
   for (const auto& route : best_grasp.transport_routes) {
     os << "Route: ";
     for (int stop : route.path) {
@@ -539,12 +539,12 @@ void process_batch(const std::string& directory, SummaryReporter& reporter,
                             "Transport Time", "Total Distance", "Total Demand",
                             "Execution Time (μs)"});
 
-  ResultTable grasp_table({"Instance", "Zones", "[LRC]", "Ejecution", "CV",
+  ResultTable grasp_table({"Instance", "Zones", "[LRC]", "Execution", "CV",
                            "TV", "Collection Time", "Transport Time",
                            "Total Distance", "Total Demand",
                            "Execution Time (μs)"});
 
-  ResultTable gvns_table({"Instance", "Zones", "kmax", "Ejecution", "CV", "TV",
+  ResultTable gvns_table({"Instance", "Zones", "kmax", "Execution", "CV", "TV",
                           "Collection Time", "Transport Time", "Total Distance",
                           "Total Demand", "Execution Time (μs)"});
   for (size_t i = 0; i < instances.size(); ++i) {

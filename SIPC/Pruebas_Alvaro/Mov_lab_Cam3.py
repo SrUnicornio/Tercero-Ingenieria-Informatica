@@ -30,7 +30,7 @@ def calculate_rotation_angle(landmarks):
 
     # Calcular el vector entre el meñique y el anular
     if len(landmarks) >= 20:
-        # diferencisr derecha e izquierda
+        # diferenciar derecha e izquierda
         if pinky.x > point.x:
             vector_x = pinky.x - point.x
             vector_y = pinky.y - point.y

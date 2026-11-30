@@ -4,11 +4,11 @@
  * Grado en Ingeniería Informática
  * Asignatura: Inteligencia Artifical
  * Curso: 3º
- * Práctica 2: Busqueda A*
+ * Práctica 2: Búsqueda A*
  * Autor: Álvaro Pérez Ramos
  * Correo: alu0101574042@ull.edu.es
  * Fecha: 18/09/2024
- * Archivo direction.h: Declaracion del enum class Directrion para establecer un nombre y del struct Direction info para almacenar el camino seguido
+ * Archivo direction.h: Declaración del enum class Direction para establecer un nombre y del struct Direction info para almacenar el camino seguido
  */
 #ifndef DIRECTION_H
 #define DIRECTION_H

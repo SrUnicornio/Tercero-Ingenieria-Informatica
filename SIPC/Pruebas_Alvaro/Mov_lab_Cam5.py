@@ -26,7 +26,7 @@ def calculate_rotation_angle(landmarks):
     pinky = landmarks[17]  # Meñique
     point = landmarks[5]   # Indice
 
-    # diferencisr derecha e izquierda
+    # diferenciar derecha e izquierda
     if pinky.x > point.x:
         vector_x = pinky.x - point.x
         vector_y = pinky.y - point.y
@@ -86,7 +86,7 @@ class Ball:
         # Verificar colisiones con las paredes
         for wall in walls:
             if self.collides_with_wall((new_x, new_y), wall):
-                # comprobar cual compoentes x oy es la que choca 
+                # comprobar cual componentes x oy es la que choca 
                 if self.collides_with_wall((new_x, self.y), wall):
                     self.velocity[0] = 0
                 if self.collides_with_wall((self.x, new_y), wall):
@@ -272,7 +272,7 @@ with HandLandmarker.create_from_options(options) as landmarker:
         laberinto.rotation_angle = max(min(new_rotation_angle, math.pi / 4), -math.pi / 4)
         # Aplicar la rotación al laberinto
         laberinto.rotate()
-        # La palota sigue la rotación del laberinto
+        # La pelota sigue la rotación del laberinto
         ball.rotate_with_maze(offset_x + maze_width * cell_size / 2, offset_y + maze_height * cell_size / 2, math.cos(laberinto.rotation_angle), math.sin(laberinto.rotation_angle))
     
       # Actualizar la posición de la pelota
