@@ -1,0 +1,16 @@
+6
+A B 53
+A C 26
+A D 30
+A E 75
+A F 78
+B C 35
+B D 77
+B E 27
+B F 33
+C D 7
+C E 96
+C F 95
+D E 54
+D F 12
+E F 80

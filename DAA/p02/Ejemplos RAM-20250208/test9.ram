@@ -1,0 +1,9 @@
+# Prueba de la operación EXP:
+# Se quiere calcular 2^3.
+# Carga 2 en el acumulador (R0), luego carga 3 y la almacena en R1.
+load =2
+load =3
+store 1
+load =2
+exp 1
+halt

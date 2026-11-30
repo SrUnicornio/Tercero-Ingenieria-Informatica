@@ -1,0 +1,68 @@
+READ: 
+    read 3
+    load 3
+    jzero END_READ
+    store 1[2]
+    load 2
+    add =1
+    store 2
+    jump READ
+END_READ: 
+    load 2
+    sub =1
+    store 2
+    store 3
+    load =1
+    store 4
+
+BUBBLE_SORT_OUTER: 
+    load 4
+    sub 2
+    jgtz END_BUBBLE_SORT
+    load 2
+    store 5
+
+BUBBLE_SORT_INNER: 
+    load 5
+    sub 4
+    jzero END_INNER
+    load 1[5-1]
+    sub 1[5]
+    jgtz SWAP
+    jump NO_SWAP
+
+SWAP:
+    load 1[5-1]
+    store 6
+    load 1[5]
+    store 1[5-1]
+    load 6
+    store 1[5]
+
+NO_SWAP:
+    load 5
+    sub =1
+    store 5
+    jump BUBBLE_SORT_INNER
+
+END_INNER:
+    load 4
+    add =1
+    store 4
+    jump BUBBLE_SORT_OUTER
+
+END_BUBBLE_SORT:
+    load =1
+    store 7
+
+BUCLE_PRINT: 
+    load 7
+    sub 2
+    jgtz END_BUCLE_PRINT
+    write 1[7]
+    load 7
+    add =1
+    store 7
+    jump BUCLE_PRINT
+END_BUCLE_PRINT: 
+    halt
